@@ -1,0 +1,655 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Michael Praise | Fullstack Developer</title>
+  <!-- FAVICON -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg'  viewBox='0 0 100 100'><rect width='100' height='100' rx='12' fill='%23c8b8ff'/><text y='.9em'    font-size='70' x='15' font-family='serif' font-weight='900' fill='%23080810'>P</text></svg>">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,900;1,700&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet"/>
+
+  <link rel="stylesheet" href="index.css">
+</head>
+
+<body>
+
+<!-- LOADER -->
+<div id="loader">
+  <div class="loader-logo">P.</div>
+  <div class="loader-bar">
+    <div class="loader-bar-fill"></div>
+  </div>
+</div>
+
+<!-- CURSOR -->
+<div id="cursor"></div>
+<div id="cursor-ring"></div>
+
+<!-- BACK TO TOP -->
+<button id="back-top" onclick="window.scrollTo({top:0,behavior:'smooth'})">
+  ↑
+</button>
+
+<!-- HEADER -->
+<header>
+
+  <div class="logo">Praizo</div>
+
+  <!-- THEME TOGGLE -->
+   <button id="themeToggle">
+  <span class="icon">🌙</span>
+  </button>
+
+
+  <!-- NAVIGATION -->
+  <nav>
+    <ul id="nav-ul">
+      <li><a href="#home" class="active">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#experience">Skills</a></li>
+      <li><a href="#services">Services</a></li>
+      <li><a href="#portfolio">Portfolio</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- HAMBURGER -->
+  <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+    <span></span>
+    <span></span>
+    <span></span>
+  </button>
+
+</header>
+
+<!-- MOBILE NAV -->
+<div class="mobile-nav" id="mobile-nav">
+
+  <a href="#home" onclick="closeMobileNav()">Home</a>
+  <a href="#about" onclick="closeMobileNav()">About</a>
+  <a href="#experience" onclick="closeMobileNav()">Skills</a>
+  <a href="#services" onclick="closeMobileNav()">Services</a>
+  <a href="#portfolio" onclick="closeMobileNav()">Portfolio</a>
+  <a href="#contact" onclick="closeMobileNav()">Contact</a>
+
+</div>
+
+<!-- HERO -->
+<section class="hero" id="home">
+
+  <div class="blob blob-1"></div>
+  <div class="blob blob-2"></div>
+  <div class="blob blob-3"></div>
+
+  <div class="hero-text">
+
+    <div class="hero-eyebrow">
+      <span class="status-dot"></span>
+        Available for work
+    </div>
+
+    <div class="typewriter-wrap">
+      <span id="typewriter"></span>
+      <span class="caret"></span>
+    </div>
+
+    <h1>
+      I'm <em>Praise</em><br>
+      Michael.
+    </h1>
+
+    <p class="hero-desc">
+      I build clean, performant, and beautiful web experiences — from pixel-perfect frontends to robust backends.
+    </p>
+
+    <div class="hero-actions">
+      <a href="#portfolio" class="btn-primary">View My Work</a>
+      <a href="#contact" class="btn-outline">Get In Touch</a>
+    </div>
+
+    <div class="hero-social">
+      <a href="https://github.com/" target="_blank">GH</a>
+
+      <a href="https://linkedin.com/in/praise-michael-8674351b1" target="_blank">
+        LI
+      </a>
+
+      <a href="https://twitter.com/" target="_blank">TW</a>
+    </div>
+
+  </div>
+
+  <!-- HERO IMAGE -->
+  <div class="hero-image-wrap">
+
+    <div class="hero-deco-ring"></div>
+
+    <div class="hero-img-box">
+      <img src="my dp.PNG" alt="Praizo"/>
+    </div>
+
+    <div class="hero-badge">
+      <span>3+</span>
+      Years of<br>Experience
+    </div>
+
+  </div>
+
+  <div class="scroll-hint">
+    <div class="scroll-hint-line"></div>
+    Scroll
+  </div>
+
+</section>
+
+<!-- MARQUEE -->
+<div class="marquee-strip">
+
+  <div class="marquee-track">
+
+    <span>HTML <em>✦</em></span>
+    <span>CSS <em>✦</em></span>
+    <span>JavaScript <em>✦</em></span>
+    <span>React <em>✦</em></span>
+    <span>Node.js <em>✦</em></span>
+    <span>Python <em>✦</em></span>
+    <span>Fullstack Dev <em>✦</em></span>
+    <span>UI Design <em>✦</em></span>
+    <span>REST APIs <em>✦</em></span>
+
+  </div>
+
+</div>
+
+<!-- ABOUT -->
+<section class="about" id="about">
+
+  <div class="about-left">
+
+    <div class="section-label reveal">
+      About Me
+    </div>
+
+    <h2 class="about-title reveal">
+      Passionate about crafting digital solutions
+    </h2>
+
+    <p class="about-text reveal">
+      I'm a fullstack developer based in Lagos, Nigeria with a strong passion for building impactful digital products.
+      I love turning complex problems into simple, beautiful, and intuitive experiences.
+    </p>
+
+    <!-- STATS -->
+    <div class="about-stats stagger">
+
+      <div class="stat-item">
+        <span class="stat-num" data-count="3">0</span>
+        <div class="stat-label">Years Exp.</div>
+      </div>
+
+      <div class="stat-item">
+        <span class="stat-num" data-count="20">0</span>
+        <div class="stat-label">Projects</div>
+      </div>
+
+      <div class="stat-item">
+        <span class="stat-num" data-count="10">0</span>
+        <div class="stat-label">Clients</div>
+      </div>
+
+    </div>
+
+    <a href="#" class="btn-primary reveal">
+      Download Resume
+    </a>
+
+  </div>
+
+  <!-- ABOUT IMAGE -->
+  <div class="about-right reveal reveal-right">
+
+    <div class="about-img-wrap">
+
+      <div class="about-deco"></div>
+      <div class="about-deco-2"></div>
+
+      <div class="about-img-box">
+        <img src="https://images.unsplash.com/photo-1537432376769-00f5c2f4c8d2?w=800&q=80" alt="About"/>
+      </div>
+
+    </div>
+
+  </div>
+
+</section>
+
+<!-- SKILLS -->
+<section class="experience" id="experience">
+
+  <div class="experience-header reveal">
+
+    <div class="section-label">Expertise</div>
+
+    <h2 class="experience-title">
+      My Knowledge Level in Software
+    </h2>
+
+    <p class="experience-sub">
+      A snapshot of my technical skills and how proficient I am in each area.
+    </p>
+
+  </div>
+
+  <div class="skills-grid stagger" id="skills-grid">
+
+    <div class="skill-item">
+      <div class="skill-top">
+        <span class="skill-name">HTML</span>
+        <span class="skill-pct">95%</span>
+      </div>
+
+      <div class="skill-track">
+        <div class="skill-fill" data-level="95"></div>
+      </div>
+    </div>
+
+    <div class="skill-item">
+      <div class="skill-top">
+        <span class="skill-name">CSS</span>
+        <span class="skill-pct">90%</span>
+      </div>
+
+      <div class="skill-track">
+        <div class="skill-fill" data-level="90"></div>
+      </div>
+    </div>
+
+    <div class="skill-item">
+      <div class="skill-top">
+        <span class="skill-name">JavaScript</span>
+        <span class="skill-pct">85%</span>
+      </div>
+
+      <div class="skill-track">
+        <div class="skill-fill" data-level="85"></div>
+      </div>
+    </div>
+
+    <div class="skill-item">
+      <div class="skill-top">
+        <span class="skill-name">React</span>
+        <span class="skill-pct">85%</span>
+      </div>
+
+      <div class="skill-track">
+        <div class="skill-fill" data-level="85"></div>
+      </div>
+    </div>
+     <div class="skill-item">
+    <div class="skill-top">
+      <span class="skill-name">Node.js</span>
+      <span class="skill-pct">80%</span>
+    </div>
+    <div class="skill-track">
+      <div class="skill-fill" data-level="80"></div>
+    </div>
+  </div>
+
+  <div class="skill-item">
+    <div class="skill-top">
+      <span class="skill-name">Python</span>
+      <span class="skill-pct">75%</span>
+    </div>
+    <div class="skill-track">
+      <div class="skill-fill" data-level="75"></div>
+    </div>
+  </div>
+
+  <div class="skill-item">
+    <div class="skill-top">
+      <span class="skill-name">MongoDB</span>
+      <span class="skill-pct">78%</span>
+    </div>
+    <div class="skill-track">
+      <div class="skill-fill" data-level="78"></div>
+    </div>
+  </div>
+
+  <div class="skill-item">
+    <div class="skill-top">
+      <span class="skill-name">Git & GitHub</span>
+      <span class="skill-pct">88%</span>
+    </div>
+    <div class="skill-track">
+      <div class="skill-fill" data-level="88"></div>
+    </div>
+  </div>
+
+
+
+  </div>
+
+</section>
+
+<!-- SERVICES -->
+<!-- SERVICES -->
+<section class="services" id="services">
+
+  <div class="services-container">
+
+    <div class="services-header">
+
+      <div class="section-label">
+        Services
+      </div>
+
+      <h2 class="services-title">
+        What I Offer
+      </h2>
+
+      <p class="services-sub">
+        From landing pages to full-scale web apps — here's how I can help bring your vision to life.
+      </p>
+
+    </div>
+
+    <div class="services-grid">
+
+      <!-- SERVICE 1 -->
+      <div class="service-card">
+
+        <div class="service-icon">🎨</div>
+
+        <div class="service-name">
+          Starter Website
+        </div>
+
+        <div class="service-desc">
+          Perfect for personal brands, freelancers, or small businesses.
+        </div>
+
+        <div class="service-price">
+          ₦80k <span>/ project</span>
+        </div>
+
+        <ul class="service-features">
+          <li>Responsive Design</li>
+          <li>SEO Setup</li>
+          <li>Contact Form</li>
+        </ul>
+
+        <a href="https://wa.link/ip3woc"
+           target="_blank"
+           class="service-cta outline">
+          Get Started →
+        </a>
+
+      </div>
+
+      <!-- SERVICE 2 -->
+      <div class="service-card featured">
+
+        <div class="featured-badge">
+          Popular
+        </div>
+
+        <div class="service-icon">⚡</div>
+
+        <div class="service-name">
+          Fullstack Web App
+        </div>
+
+        <div class="service-desc">
+          Complete frontend + backend solution with APIs and databases.
+        </div>
+
+        <div class="service-price">
+          ₦250k <span>/ project</span>
+        </div>
+
+        <ul class="service-features">
+          <li>Authentication</li>
+          <li>Database Design</li>
+          <li>Deployment</li>
+        </ul>
+
+        <a href="https://wa.link/ip3woc"
+           target="_blank"
+           class="service-cta">
+          Start Project →
+        </a>
+
+      </div>
+
+      <!-- SERVICE 3 -->
+      <div class="service-card">
+
+        <div class="service-icon">🚀</div>
+
+        <div class="service-name">
+          Portfolio Website
+        </div>
+
+        <div class="service-desc">
+          Modern personal portfolio to showcase your work professionally.
+        </div>
+
+        <div class="service-price">
+          ₦120k <span>/ project</span>
+        </div>
+
+        <ul class="service-features">
+          <li>Custom Design</li>
+          <li>Animations</li>
+          <li>Mobile Optimized</li>
+        </ul>
+
+        <a href="https://wa.link/ip3woc"
+           target="_blank"
+           class="service-cta outline">
+          Book Now →
+        </a>
+      
+
+      </div>
+
+    </div>
+
+  </div>
+
+</section>
+
+
+<!-- PORTFOLIO -->
+<section class="portfolio" id="portfolio">
+
+  <div class="portfolio-header reveal">
+
+    <div>
+      <div class="section-label">Portfolio</div>
+      <h2 class="portfolio-title">Recent Projects</h2>
+    </div>
+
+    <a href="#" class="btn-outline">
+      View All →
+    </a>
+
+  </div>
+
+  <div class="portfolio-grid stagger">
+
+  <!-- PROJECT 1 -->
+  <div class="project-card">
+    <div class="project-img">
+      <div class="project-num">01</div>
+      <div class="project-overlay">
+        <a href="#" class="project-link live">↗ Live Demo</a>
+        <a href="#" class="project-link code">⌥ Code</a>
+      </div>
+    </div>
+    <div class="project-info">
+      <div class="project-meta">
+        <span class="project-tag">Web App</span>
+        <span class="project-year">2026</span>
+      </div>
+      <div class="project-name">E-Commerce Platform</div>
+      <div class="project-desc">
+        A fullstack shopping app with cart, auth and Paystack integration.
+      </div>
+      <div class="project-stack">
+        <span class="stack-tag">React</span>
+        <span class="stack-tag">Node.js</span>
+        <span class="stack-tag">MongoDB</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- PROJECT 2 -->
+  <div class="project-card">
+    <div class="project-img">
+      <div class="project-num">02</div>
+      <div class="project-overlay">
+        <a href="#" class="project-link live">↗ Live Demo</a>
+        <a href="#" class="project-link code">⌥ Code</a>
+      </div>
+    </div>
+    <div class="project-info">
+      <div class="project-meta">
+        <span class="project-tag">Dashboard</span>
+        <span class="project-year">2025</span>
+      </div>
+      <div class="project-name">Admin Dashboard</div>
+      <div class="project-desc">
+        A data-rich analytics dashboard with charts, user management and dark mode.
+      </div>
+      <div class="project-stack">
+        <span class="stack-tag">React</span>
+        <span class="stack-tag">Chart.js</span>
+        <span class="stack-tag">Tailwind</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- PROJECT 3 -->
+  <div class="project-card">
+    <div class="project-img">
+      <div class="project-num">03</div>
+      <div class="project-overlay">
+        <a href="#" class="project-link live">↗ Live Demo</a>
+        <a href="#" class="project-link code">⌥ Code</a>
+      </div>
+    </div>
+    <div class="project-info">
+      <div class="project-meta">
+        <span class="project-tag">Mobile App</span>
+        <span class="project-year">2025</span>
+      </div>
+      <div class="project-name">Task Manager App</div>
+      <div class="project-desc">
+        A productivity app with drag-and-drop tasks, reminders and team collaboration.
+      </div>
+      <div class="project-stack">
+        <span class="stack-tag">React Native</span>
+        <span class="stack-tag">Firebase</span>
+        <span class="stack-tag">Redux</span>
+      </div>
+    </div>
+  </div>
+  
+  </div>
+
+</section>
+
+<!-- CONTACT -->
+<section class="contact" id="contact">
+
+  <div>
+
+    <div class="section-label reveal">
+      Contact
+    </div>
+
+    <h2 class="contact-title reveal">
+      Let's Work Together
+    </h2>
+
+    <p class="contact-sub reveal">
+      Have a project in mind or just want to say hi? My inbox is always open.
+    </p>
+
+    <div class="stagger">
+
+      <div class="contact-detail">
+        <div class="contact-icon">📍</div>
+        <div><strong>Lagos, Nigeria</strong></div>
+      </div>
+
+      <div class="contact-detail">
+        <div class="contact-icon">📧</div>
+        <div><strong>praizophy15@gmail.com</strong></div>
+      </div>
+
+      <div class="contact-detail">
+        <div class="contact-icon">📱</div>
+        <div><strong>+234 708 046 8645</strong></div>
+      </div>
+
+    </div>
+
+  </div>
+
+  <!-- CONTACT FORM -->
+  <div class="reveal reveal-right">
+
+    <div class="form-group">
+      <input type="text" placeholder="Your Name"/>
+    </div>
+
+    <div class="form-group">
+      <input type="email" placeholder="Your Email"/>
+    </div>
+
+    <div class="form-group">
+      <input type="text" placeholder="Subject"/>
+    </div>
+
+    <div class="form-group">
+      <textarea placeholder="Your Message"></textarea>
+    </div>
+
+    <a href="https://wa.link/ip3woc"
+       target="_blank"
+       class="btn-primary"
+       style="width:100%;display:block;text-align:center;text-decoration:none;">
+
+      💬 Send Message
+
+    </a>
+
+  </div>
+
+</section>
+
+<!-- FOOTER -->
+<footer>
+
+  <div class="footer-logo">
+    Praizo
+  </div>
+
+  <div class="footer-copy">
+    © 2026 Michael Praizo. All rights reserved.
+  </div>
+
+  <div class="footer-links">
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#contact">Contact</a>
+  </div>
+
+</footer>
+
+<script src="index.js"></script>
+
+</body>
+</html>
